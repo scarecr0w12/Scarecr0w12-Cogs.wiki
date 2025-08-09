@@ -76,6 +76,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 ## Documentation Pages
 - [[architecture|architecture]]
+- [[architecture new|architecture_new]]
 - [[commands|commands]]
 - [[configuration|configuration]]
 - [[error patterns|error-patterns]]
